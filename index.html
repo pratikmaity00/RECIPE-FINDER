@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RECIPE FINDER</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.css"
+    />
+
+    <link rel="stylesheet" href="./src/output.css" />
+  </head>
+  <body class="flex justify-center items-center min-h-screen p-4">
+    <div class="max-w-[1000px] w-full m-auto" id="child">
+      <h1
+        class="flex gap-3 items-center justify-center text-orange-500 mb-4 text-3xl font-bold"
+      >
+        <i class="fa-solid fa-utensils"></i> <span>Recipe Finder</span>
+      </h1>
+      <p class="text-gray-500 text-center mb-5">
+        Find delicious recipes from around the world
+      </p>
+
+      <form class="flex flex-col sm:flex-row gap-3 max-w-[500px] w-full m-auto">
+        <input
+          class="rounded-md p-2 border border-gray-400 shadow-md focus:outline-orange-400 w-full focus:text-orange-400 inp"
+          type="text"
+          name="search"
+          placeholder="Search for meals or keywords..."
+        />
+        <input
+          class="rounded-md py-2 px-4 bg-orange-400 text-white font-bold"
+          type="submit"
+          value="Search"
+        />
+      </form>
+
+      <!-- SERCH RESULT COME FROM JS -->
+      <p class="hidden font-medium mt-6 text-center search-res-main">
+        Serch results for "<span class="search-res"></span>";
+      </p>
+
+      <div
+        class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-6 wrapper"
+      ></div>
+    </div>
+
+    <div id="modal" class="hidden bg-white p-4 rounded-md max-w-[1000px] w-full m-auto shadow-md"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.umd.js"></script>
+    <script src="./js/fancybox.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
